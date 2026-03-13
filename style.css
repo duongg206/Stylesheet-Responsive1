@@ -1,0 +1,50 @@
+body{
+    font-family: Arial;
+    margin:0;
+    text-align:center;
+}
+
+header{
+    background:#444;
+    color:white;
+    padding:20px;
+}
+
+.container{
+    width:100%;
+}
+
+.item{
+    width:90%;
+    margin:10px auto;
+    border:1px solid #ccc;
+    padding:10px;
+}
+
+img{
+    width:100%;
+}
+
+/* TABLET VIEW */
+@media screen and (min-width:772px){
+
+.item{
+    width:45%;
+    display:inline-block;
+    vertical-align:top;
+}
+
+img{
+    max-height:30vh;
+}
+
+}
+
+/* LARGE SCREEN VIEW */
+@media screen and (min-width:998px){
+
+.item{
+    width:30%;
+}
+
+}
